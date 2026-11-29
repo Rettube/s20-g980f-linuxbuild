@@ -7,6 +7,8 @@ body:
     attributes:
       label: Description
       description: A clear and concise description of the requested feature.
+      placeholder: |
+        e.g., Add Panfrost G77 optimization for Exynos 990
     validations:
       required: true
   - type: textarea
@@ -19,7 +21,7 @@ body:
     attributes:
       label: Component
       description: Which subsystem/component is this for?
-      choices:
+      options:
         - "Kernel (mainline Linux)"
         - "Device Tree (DTS)"
         - "Bootchain (S-Boot → S-LK → lk3rd)"

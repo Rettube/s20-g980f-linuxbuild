@@ -7,6 +7,8 @@ body:
     attributes:
       label: Description
       description: A clear and concise description of what the bug is.
+      placeholder: |
+        e.g., Kernel panics when booting via lk3rd
     validations:
       required: true
   - type: textarea
@@ -35,7 +37,7 @@ body:
     attributes:
       label: Device Status
       description: Current state of the port
-      choices:
+      options:
         - "Device available, survey.sh completed"
         - "Device unavailable, preparatory work only"
         - "Bring-up in progress"
