@@ -40,7 +40,7 @@ make ARCH=arm64 olddefconfig
 
 echo "==> Building kernel..."
 make ARCH=arm64 CROSS_COMPILE="$CROSS_COMPILE" \
-     KBUILD_BUILD_VERSION="1-postmarketOS" \
+     KBUILD_BUILD_VERSION="1-Nura" \
      Image dtbs modules -j"$JOBS"
 
 echo ""

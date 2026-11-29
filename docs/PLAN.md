@@ -1,4 +1,4 @@
-# План портирования mainline Linux + postmarketOS на SM-G980F (x1slte)
+# План портирования mainline Linux + Nura на SM-G980F (x1slte)
 
 ## Этап 0 — Проверка возможности (неделя 0)
 
@@ -31,7 +31,7 @@
 4. Собрать uniLoader с ядром+DTB+initramfs.
 5. Прошить через `deploy-z3s-uniloader.sh` (адаптировать под x1slte).
 
-## Этап 4 — postmarketOS device-апорт (неделя 5-6)
+## Этап 4 — Nura device-апорт (неделя 5-6)
 
 1. `pmaports/device/testing/device-samsung-x1slte/` — уже создан (deviceinfo, APKBUILD).
 2. `pmaports/device/testing/linux-postmarketos-exynos990/` — ядерный aport (базируется на существующем exynos9820, но с конфигом x1slte).

@@ -3,7 +3,7 @@
 pkgname=device-samsung-x1slte
 pkgver=0.0.0
 pkgrel=0
-pkgdesc="Samsung Galaxy S20 4G (SM-G980F, x1slte) device package for postmarketOS"
+pkgdesc="Samsung Galaxy S20 4G (SM-G980F, x1slte) device package for Nura"
 url="https://wiki.postmarketos.org/wiki/Samsung_Galaxy_S20_4G_(samsung-x1slte)"
 arch="aarch64"
 license="MIT"

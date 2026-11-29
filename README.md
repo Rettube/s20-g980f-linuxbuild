@@ -1,6 +1,6 @@
-# postmarketOS + mainline Linux для Samsung Galaxy S20 4G (SM-G980F, x1slte)
+# Nura + mainline Linux для Samsung Galaxy S20 4G (SM-G980F, x1slte)
 
-Домашняя страница порта mainline-ядра и postmarketOS на Samsung Galaxy S20 4G (SM-G980F, кодовое имя x1slte, Exynos 990 / exynos9830).
+Домашняя страница порта mainline-ядра и Nura на Samsung Galaxy S20 4G (SM-G980F, кодовое имя x1slte, Exynos 990 / exynos9830).
 
 Статус: ранний bring-up. Пока только загрузочный DT.
 

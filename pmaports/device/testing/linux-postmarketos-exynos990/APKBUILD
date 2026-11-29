@@ -50,7 +50,7 @@ prepare() {
 build() {
     unset LDFLAGS
     make ARCH="$_carch" LLVM=1 \
-        KBUILD_BUILD_VERSION="$((pkgrel + 1))-postmarketOS" \
+        KBUILD_BUILD_VERSION="$((pkgrel + 1))-Nura" \
         Image dtbs modules
 }
 

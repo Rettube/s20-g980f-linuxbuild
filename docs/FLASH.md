@@ -51,7 +51,7 @@ heimdall flash --BOOT stock-boot.img
 
 Если lk3rd сломан — прошить lk3rd повторно или вернуться на сток через Odin (full firmware package с сайта Samsung/SamMobile).
 
-## 4. postmarketOS rootfs
+## 4. Nura rootfs
 
 ```bash
 pmbootstrap init    # выбрать устройство samsung-x1slte

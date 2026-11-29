@@ -1,4 +1,4 @@
-# postmarketOS kernel config for Exynos 990 (x1slte / x1s / z3s / r8s / c1s)
+# Nura kernel config for Exynos 990 (x1slte / x1s / z3s / r8s / c1s)
 # Base: defconfig + fragment from config/linux990-x1slte.config in port repo
 CONFIG_ARM64=y
 CONFIG_ARCH_EXYNOS=y
