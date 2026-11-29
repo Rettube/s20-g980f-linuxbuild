@@ -1,0 +1,51 @@
+name: Hardware Dump
+description: Submit hardware ground-truth dump from Samsung Galaxy S20 4G
+title: "[Hardware Dump] "
+labels: ["hardware-dump", "device-requirements"]
+body:
+  - type: textarea
+    attributes:
+      label: Device Information
+      description:
+        - Device model, region, software version
+      placeholder: |
+        e.g., SM-G980F, Android 14, One UI 6.0
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: survey.sh Output
+      description:
+        - Paste the output from `tools/survey.sh` run on the device via adb root
+        - Include all sections (display, touch, PMIC, memory, etc.)
+      placeholder: |
+        [survey.sh output will appear here]
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Port Stage
+      description: Current stage of the mainline Linux port
+      choices:
+        - "Initial scaffolding (no device)"
+        - "DT compiled but untested"
+        - "Kernel boots via lk3rd"
+        - "Basic bring-up (display/touch working)"
+        - "Advanced bring-up (UFS, Wi-Fi, etc.)"
+        - "Full functional port"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Kernel Configuration
+      description: defconfig + fragment used, or custom config
+      placeholder: e.g., config/linux990-x1slte.config
+    validations:
+      required: false
+  - type: input
+    attributes:
+      label: Git Reference
+      description: Commit hash or tag of current working state
+      placeholder: e.g., 0df6d4b72
+    validations:
+      required: false
