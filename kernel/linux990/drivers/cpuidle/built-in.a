@@ -1,0 +1,20 @@
+!<thin>
+//                                              134       `
+cpuidle.o/
+driver.o/
+governor.o/
+sysfs.o/
+governors/menu.o/
+dt_idle_states.o/
+dt_idle_genpd.o/
+cpuidle-psci.o/
+cpuidle-psci-domain.o/
+/0              0           0     0     644     73968     `
+/11             0           0     0     644     29624     `
+/21             0           0     0     644     18488     `
+/33             0           0     0     644     62584     `
+/42             0           0     0     644     23904     `
+/60             0           0     0     644     22992     `
+/78             0           0     0     644     27440     `
+/95             0           0     0     644     59048     `
+/111            0           0     0     644     28208     `

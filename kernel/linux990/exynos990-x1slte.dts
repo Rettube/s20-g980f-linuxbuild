@@ -1,0 +1,29 @@
+// SPDX-License-Identifier: GPL-2.0 OR BSD-3-Clause
+/*
+ * Samsung Galaxy S20 4G (x1slte/SM-G980F) device tree source
+ *
+ * Early bring-up DT for Nura + mainline Linux.
+ * Base: upstream arch/arm64/boot/dts/exynos/exynos990-x1slte.dts (Linux >= 6.14)
+ *       includes exynos990-x1s-common.dtsi (pinctrl, simplefb, gpio-keys, etc.)
+ *
+ * Status: minimal bring-up. Display = simplefb from bootloader-lit DECON.
+ *         UFS, USB, ACPM/S2MPS19, microSD need board-specific validation.
+ */
+
+#include "exynos990-x1s-common.dtsi"
+
+/ {
+	model = "Samsung Galaxy S20 4G (SM-G980F)";
+	compatible = "samsung,x1slte", "samsung,exynos990";
+
+	memory@80000000 {
+		device_type = "memory";
+		reg = <0x0 0x80000000 0x0 0x3ab00000>,
+		      /* Memory hole */
+		      <0x0 0xc1200000 0x0 0x1ee00000>,
+		      /* Memory hole */
+		      <0x0 0xe1900000 0x0 0x1e700000>,
+		      /* Memory hole */
+		      <0x8 0x80000000 0x1 0x7ec00000>;
+	};
+};

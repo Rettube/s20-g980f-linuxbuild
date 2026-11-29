@@ -1,0 +1,1 @@
+savedcmd_drivers/gpu/drm/msm/generated/dsi_phy_28nm_8960.xml.h := mkdir -p drivers/gpu/drm/msm/generated && python3 ./drivers/gpu/drm/msm/registers/gen_header.py --no-validate --rnn ./drivers/gpu/drm/msm/registers --xml drivers/gpu/drm/msm/registers/display/dsi_phy_28nm_8960.xml c-defines > drivers/gpu/drm/msm/generated/dsi_phy_28nm_8960.xml.h

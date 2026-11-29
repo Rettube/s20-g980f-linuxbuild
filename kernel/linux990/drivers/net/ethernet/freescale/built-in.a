@@ -1,0 +1,77 @@
+!<thin>
+//                                              690       `
+fec_main.o/
+fec_ptp.o/
+xgmac_mdio.o/
+fman/fman_muram.o/
+fman/fman.o/
+fman/fman_sp.o/
+fman/fman_keygen.o/
+fman/fman_port.o/
+fman/mac.o/
+fman/fman_dtsec.o/
+fman/fman_memac.o/
+fman/fman_tgec.o/
+dpaa/dpaa_eth.o/
+dpaa/dpaa_ethtool.o/
+dpaa/dpaa_eth_sysfs.o/
+dpaa2/dpaa2-eth.o/
+dpaa2/dpaa2-ethtool.o/
+dpaa2/dpni.o/
+dpaa2/dpaa2-mac.o/
+dpaa2/dpmac.o/
+dpaa2/dpaa2-eth-devlink.o/
+dpaa2/dpaa2-xsk.o/
+dpaa2/dpaa2-eth-debugfs.o/
+dpaa2/dpaa2-ptp.o/
+dpaa2/dprtc.o/
+enetc/enetc.o/
+enetc/enetc_cbdr.o/
+enetc/enetc_ethtool.o/
+enetc/enetc_pf_common.o/
+enetc/enetc_pf.o/
+enetc/enetc_msg.o/
+enetc/enetc_qos.o/
+enetc/enetc_vf.o/
+enetc/enetc_ierb.o/
+enetc/enetc_pci_mdio.o/
+enetc/enetc_mdio.o/
+enetc/enetc_ptp.o/
+
+/0              0           0     0     644     410744    `
+/12             0           0     0     644     67920     `
+/23             0           0     0     644     64048     `
+/37             0           0     0     644     20592     `
+/56             0           0     0     644     137112    `
+/69             0           0     0     644     14488     `
+/85             0           0     0     644     30264     `
+/105            0           0     0     644     83864     `
+/123            0           0     0     644     41856     `
+/135            0           0     0     644     129824    `
+/154            0           0     0     644     119000    `
+/173            0           0     0     644     96008     `
+/191            0           0     0     644     305024    `
+/208            0           0     0     644     60256     `
+/229            0           0     0     644     30824     `
+/252            0           0     0     644     384432    `
+/271            0           0     0     644     81112     `
+/294            0           0     0     644     83952     `
+/308            0           0     0     644     61032     `
+/327            0           0     0     644     21392     `
+/342            0           0     0     644     54152     `
+/369            0           0     0     644     53504     `
+/388            0           0     0     644     41208     `
+/415            0           0     0     644     42176     `
+/434            0           0     0     644     19600     `
+/449            0           0     0     644     466440    `
+/464            0           0     0     644     65016     `
+/484            0           0     0     644     256104    `
+/507            0           0     0     644     53424     `
+/532            0           0     0     644     211144    `
+/550            0           0     0     644     52584     `
+/569            0           0     0     644     222024    `
+/588            0           0     0     644     61888     `
+/606            0           0     0     644     36096     `
+/626            0           0     0     644     36848     `
+/650            0           0     0     644     71160     `
+/670            0           0     0     644     42968     `

@@ -1,0 +1,30 @@
+!<thin>
+//                                              234       `
+qbman/bman_ccsr.o/
+qbman/qman_ccsr.o/
+qbman/bman_portal.o/
+qbman/qman_portal.o/
+qbman/bman.o/
+qbman/qman.o/
+qbman/dpaa_sys.o/
+rcpm.o/
+guts.o/
+dpio/dpio.o/
+dpio/qbman-portal.o/
+dpio/dpio-service.o/
+dpio/dpio-driver.o/
+dpaa2-console.o/
+/0              0           0     0     644     32544     `
+/19             0           0     0     644     62888     `
+/38             0           0     0     644     46816     `
+/59             0           0     0     644     51840     `
+/80             0           0     0     644     68088     `
+/94             0           0     0     644     238712    `
+/108            0           0     0     644     16064     `
+/126            0           0     0     644     40824     `
+/134            0           0     0     644     34352     `
+/142            0           0     0     644     19288     `
+/155            0           0     0     644     112208    `
+/176            0           0     0     644     98736     `
+/197            0           0     0     644     41512     `
+/217            0           0     0     644     45312     `

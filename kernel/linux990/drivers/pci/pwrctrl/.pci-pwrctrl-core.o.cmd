@@ -1,0 +1,1 @@
+savedcmd_drivers/pci/pwrctrl/pci-pwrctrl-core.o := aarch64-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/pci/pwrctrl/pci-pwrctrl-core.o @drivers/pci/pwrctrl/pci-pwrctrl-core.mod 

@@ -1,0 +1,46 @@
+!<thin>
+//                                              428       `
+core.o/
+amlogic/reset-meson.o/
+amlogic/reset-meson-common.o/
+hisilicon/hi6220_reset.o/
+hisilicon/reset-hi3660.o/
+tegra/reset-bpmp.o/
+reset-brcmstb.o/
+reset-brcmstb-rescal.o/
+reset-imx7.o/
+reset-imx8mp-audiomix.o/
+reset-npcm.o/
+reset-ma35d1.o/
+reset-qcom-aoss.o/
+reset-raspberrypi.o/
+reset-rzg2l-usbphy-ctrl.o/
+reset-scmi.o/
+reset-simple.o/
+reset-sunxi.o/
+reset-ti-sci.o/
+reset-uniphier.o/
+reset-uniphier-glue.o/
+reset-zynqmp.o/
+/0              0           0     0     644     120368    `
+/8              0           0     0     644     20096     `
+/31             0           0     0     644     20992     `
+/61             0           0     0     644     22712     `
+/87             0           0     0     644     20968     `
+/113            0           0     0     644     13656     `
+/133            0           0     0     644     25048     `
+/150            0           0     0     644     27432     `
+/174            0           0     0     644     31280     `
+/188            0           0     0     644     26376     `
+/213            0           0     0     644     54864     `
+/227            0           0     0     644     26960     `
+/243            0           0     0     644     24296     `
+/262            0           0     0     644     26992     `
+/283            0           0     0     644     41424     `
+/310            0           0     0     644     20240     `
+/324            0           0     0     644     29176     `
+/340            0           0     0     644     19376     `
+/355            0           0     0     644     26872     `
+/371            0           0     0     644     36112     `
+/389            0           0     0     644     28448     `
+/412            0           0     0     644     26696     `

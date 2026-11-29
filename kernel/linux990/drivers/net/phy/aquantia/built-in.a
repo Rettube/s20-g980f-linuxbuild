@@ -1,0 +1,11 @@
+!<thin>
+//                                              74        `
+aquantia_main.o/
+aquantia_firmware.o/
+aquantia_leds.o/
+aquantia_hwmon.o/
+
+/0              0           0     0     644     98968     `
+/17             0           0     0     644     30304     `
+/38             0           0     0     644     16792     `
+/55             0           0     0     644     23960     `

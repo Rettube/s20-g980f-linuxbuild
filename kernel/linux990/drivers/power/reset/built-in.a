@@ -1,0 +1,17 @@
+!<thin>
+//                                              124       `
+brcmstb-reboot.o/
+msm-poweroff.o/
+xgene-reboot.o/
+syscon-reboot.o/
+syscon-poweroff.o/
+reboot-mode.o/
+syscon-reboot-mode.o/
+
+/0              0           0     0     644     18248     `
+/18             0           0     0     644     16720     `
+/34             0           0     0     644     20568     `
+/50             0           0     0     644     21928     `
+/67             0           0     0     644     21152     `
+/86             0           0     0     644     26128     `
+/101            0           0     0     644     21600     `

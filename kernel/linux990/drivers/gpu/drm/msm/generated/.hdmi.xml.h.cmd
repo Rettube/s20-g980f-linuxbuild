@@ -1,0 +1,1 @@
+savedcmd_drivers/gpu/drm/msm/generated/hdmi.xml.h := mkdir -p drivers/gpu/drm/msm/generated && python3 ./drivers/gpu/drm/msm/registers/gen_header.py --no-validate --rnn ./drivers/gpu/drm/msm/registers --xml drivers/gpu/drm/msm/registers/display/hdmi.xml c-defines > drivers/gpu/drm/msm/generated/hdmi.xml.h

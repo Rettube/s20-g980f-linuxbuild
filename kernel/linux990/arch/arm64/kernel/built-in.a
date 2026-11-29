@@ -1,0 +1,153 @@
+!<thin>
+//                                              970       `
+debug-monitors.o/
+entry.o/
+irq.o/
+fpsimd.o/
+entry-common.o/
+entry-fpsimd.o/
+process.o/
+ptrace.o/
+setup.o/
+signal.o/
+sys.o/
+stacktrace.o/
+time.o/
+traps.o/
+io.o/
+vdso.o/
+hyp-stub.o/
+psci.o/
+cpu_ops.o/
+return_address.o/
+cpuinfo.o/
+cpu_errata.o/
+cpufeature.o/
+alternative.o/
+cacheinfo.o/
+smp.o/
+smp_spin_table.o/
+topology.o/
+smccc-call.o/
+syscall.o/
+proton-pack.o/
+idle.o/
+patching.o/
+pi/idreg-override.pi.o/
+pi/map_kernel.pi.o/
+pi/map_range.pi.o/
+pi/lib-fdt.pi.o/
+pi/lib-fdt_ro.pi.o/
+pi/relocate.pi.o/
+pi/kaslr_early.pi.o/
+rsi.o/
+sys32.o/
+signal32.o/
+sys_compat.o/
+sigreturn32.o/
+kuser32.o/
+module.o/
+module-plts.o/
+perf_regs.o/
+perf_callchain.o/
+hw_breakpoint.o/
+sleep.o/
+suspend.o/
+jump_label.o/
+efi.o/
+efi-rt-wrapper.o/
+pci.o/
+acpi.o/
+acpi_numa.o/
+paravirt.o/
+kaslr.o/
+hibernate.o/
+hibernate-asm.o/
+elfcore.o/
+machine_kexec.o/
+relocate_kernel.o/
+cpu-reset.o/
+machine_kexec_file.o/
+kexec_image.o/
+crash_dump.o/
+vmcore_info.o/
+pointer_auth.o/
+mte.o/
+vdso-wrap.o/
+head.o/
+
+/0              0           0     0     644     96240     `
+/18             0           0     0     644     52840     `
+/27             0           0     0     644     32456     `
+/34             0           0     0     644     200480    `
+/44             0           0     0     644     177168    `
+/60             0           0     0     644     3976      `
+/76             0           0     0     644     111944    `
+/87             0           0     0     644     151408    `
+/97             0           0     0     644     53704     `
+/106            0           0     0     644     204648    `
+/116            0           0     0     644     70560     `
+/123            0           0     0     644     75200     `
+/137            0           0     0     644     24120     `
+/145            0           0     0     644     95160     `
+/154            0           0     0     644     12560     `
+/160            0           0     0     644     47536     `
+/168            0           0     0     644     7400      `
+/180            0           0     0     644     28960     `
+/188            0           0     0     644     29128     `
+/199            0           0     0     644     23296     `
+/217            0           0     0     644     67432     `
+/228            0           0     0     644     51752     `
+/242            0           0     0     644     294944    `
+/256            0           0     0     644     49224     `
+/271            0           0     0     644     29056     `
+/284            0           0     0     644     131528    `
+/291            0           0     0     644     18368     `
+/309            0           0     0     644     67232     `
+/321            0           0     0     644     3504      `
+/335            0           0     0     644     22752     `
+/346            0           0     0     644     146784    `
+/361            0           0     0     644     9344      `
+/369            0           0     0     644     34848     `
+/381            0           0     0     644     42504     `
+/405            0           0     0     644     53000     `
+/425            0           0     0     644     14640     `
+/444            0           0     0     644     17056     `
+/461            0           0     0     644     39392     `
+/481            0           0     0     644     10632     `
+/499            0           0     0     644     13504     `
+/520            0           0     0     644     29912     `
+/527            0           0     0     644     89264     `
+/536            0           0     0     644     131072    `
+/548            0           0     0     644     19736     `
+/562            0           0     0     644     880       `
+/577            0           0     0     644     1392      `
+/588            0           0     0     644     36784     `
+/598            0           0     0     644     34600     `
+/613            0           0     0     644     19472     `
+/626            0           0     0     644     12640     `
+/644            0           0     0     644     82640     `
+/661            0           0     0     644     3928      `
+/670            0           0     0     644     47720     `
+/681            0           0     0     644     10168     `
+/695            0           0     0     644     55696     `
+/702            0           0     0     644     2848      `
+/720            0           0     0     644     23336     `
+/727            0           0     0     644     51304     `
+/735            0           0     0     644     31824     `
+/748            0           0     0     644     37464     `
+/760            0           0     0     644     9992      `
+/769            0           0     0     644     69920     `
+/782            0           0     0     644     2832      `
+/799            0           0     0     644     29512     `
+/810            0           0     0     644     39184     `
+/827            0           0     0     644     2672      `
+/846            0           0     0     644     872       `
+/859            0           0     0     644     23600     `
+/881            0           0     0     644     16616     `
+/896            0           0     0     644     13712     `
+/910            0           0     0     644     15016     `
+/925            0           0     0     644     30304     `
+/941            0           0     0     644     88960     `
+/948            0           0     0     644     9040      `
+/961            0           0     0     644     77376     `

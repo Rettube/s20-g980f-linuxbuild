@@ -1,0 +1,38 @@
+!<thin>
+//                                              274       `
+spi.o/
+spi-mem.o/
+spi-armada-3700.o/
+spi-iproc-qspi.o/
+spi-brcmstb-qspi.o/
+spi-bcm-qspi.o/
+spi-cadence-quadspi.o/
+spi-fsl-dspi.o/
+spi-fsl-lpspi.o/
+spi-fsl-qspi.o/
+spi-mt65xx.o/
+spi-nxp-fspi.o/
+spi-orion.o/
+spi-pl022.o/
+spi-qup.o/
+spi-rockchip.o/
+spi-s3c64xx.o/
+spi-sun6i.o/
+/0              0           0     0     644     372368    `
+/7              0           0     0     644     83520     `
+/18             0           0     0     644     94720     `
+/37             0           0     0     644     31288     `
+/55             0           0     0     644     15408     `
+/75             0           0     0     644     153432    `
+/91             0           0     0     644     183888    `
+/114            0           0     0     644     88920     `
+/130            0           0     0     644     90528     `
+/147            0           0     0     644     85552     `
+/163            0           0     0     644     128224    `
+/177            0           0     0     644     99976     `
+/193            0           0     0     644     78704     `
+/206            0           0     0     644     128072    `
+/219            0           0     0     644     112320    `
+/230            0           0     0     644     98304     `
+/246            0           0     0     644     132888    `
+/261            0           0     0     644     91128     `

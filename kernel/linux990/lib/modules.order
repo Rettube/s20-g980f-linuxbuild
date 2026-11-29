@@ -1,0 +1,8 @@
+lib/crypto/libchacha.o
+lib/crypto/libarc4.o
+lib/crypto/libcurve25519-generic.o
+lib/crypto/libdes.o
+lib/zstd/zstd_compress.o
+lib/crc-ccitt.o
+lib/reed_solomon/reed_solomon.o
+lib/raid6/raid6_pq.o

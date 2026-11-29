@@ -1,0 +1,1 @@
+savedcmd_drivers/staging/vc04_services/modules.order := {   echo drivers/staging/vc04_services/vchiq.o;   cat drivers/staging/vc04_services/bcm2835-audio/modules.order; :; } > drivers/staging/vc04_services/modules.order

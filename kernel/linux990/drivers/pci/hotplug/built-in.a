@@ -1,0 +1,10 @@
+!<thin>
+//                                              66        `
+pci_hotplug_core.o/
+acpi_pcihp.o/
+acpiphp_core.o/
+acpiphp_glue.o/
+/0              0           0     0     644     47728     `
+/20             0           0     0     644     25416     `
+/34             0           0     0     644     30800     `
+/50             0           0     0     644     95832     `

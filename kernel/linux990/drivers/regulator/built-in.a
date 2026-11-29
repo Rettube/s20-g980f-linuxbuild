@@ -1,0 +1,83 @@
+!<thin>
+//                                              728       `
+core.o/
+dummy.o/
+fixed-helper.o/
+helpers.o/
+devres.o/
+irq_helpers.o/
+of_regulator.o/
+fixed.o/
+cros-ec-regulator.o/
+scmi-regulator.o/
+axp20x-regulator.o/
+bd718x7-regulator.o/
+bd9571mwv-regulator.o/
+fan53555.o/
+gpio-regulator.o/
+hi6421v530-regulator.o/
+hi655x-regulator.o/
+max77620-regulator.o/
+max8973-regulator.o/
+mp8859.o/
+mt6357-regulator.o/
+mt6358-regulator.o/
+mt6359-regulator.o/
+mt6360-regulator.o/
+mt6397-regulator.o/
+qcom-rpmh-regulator.o/
+qcom_smd-regulator.o/
+qcom_spmi-regulator.o/
+pca9450-regulator.o/
+pf8x00-regulator.o/
+pfuze100-regulator.o/
+pwm-regulator.o/
+raa215300.o/
+rk808-regulator.o/
+rohm-regulator.o/
+s2mps11.o/
+sun20i-regulator.o/
+tps65219-regulator.o/
+uniphier-regulator.o/
+renesas-usb-vbus-regulator.o/
+
+/0              0           0     0     644     355576    `
+/8              0           0     0     644     27640     `
+/17             0           0     0     644     15816     `
+/33             0           0     0     644     51744     `
+/44             0           0     0     644     53608     `
+/54             0           0     0     644     44920     `
+/69             0           0     0     644     63336     `
+/85             0           0     0     644     47272     `
+/94             0           0     0     644     40064     `
+/115            0           0     0     644     45392     `
+/133            0           0     0     644     133648    `
+/153            0           0     0     644     100000    `
+/174            0           0     0     644     50224     `
+/197            0           0     0     644     40896     `
+/209            0           0     0     644     47392     `
+/227            0           0     0     644     36448     `
+/251            0           0     0     644     38424     `
+/271            0           0     0     644     80616     `
+/293            0           0     0     644     49632     `
+/314            0           0     0     644     30280     `
+/324            0           0     0     644     53592     `
+/344            0           0     0     644     88096     `
+/364            0           0     0     644     87992     `
+/384            0           0     0     644     51456     `
+/404            0           0     0     644     52840     `
+/424            0           0     0     644     134472    `
+/447            0           0     0     644     136472    `
+/469            0           0     0     644     171248    `
+/492            0           0     0     644     60848     `
+/513            0           0     0     644     61592     `
+/533            0           0     0     644     67216     `
+/555            0           0     0     644     54840     `
+/572            0           0     0     644     25288     `
+/585            0           0     0     644     120088    `
+/604            0           0     0     644     29944     `
+/622            0           0     0     644     168480    `
+/633            0           0     0     644     33048     `
+/653            0           0     0     644     50248     `
+/675            0           0     0     644     42904     `
+/697            0           0     0     644     30616     `

@@ -1,0 +1,60 @@
+!<thin>
+//                                              660       `
+hix5hd2_gmac.o/
+hns_mdio.o/
+hns/hnae.o/
+hns/hns_ae_adapt.o/
+hns/hns_dsaf_gmac.o/
+hns/hns_dsaf_mac.o/
+hns/hns_dsaf_misc.o/
+hns/hns_dsaf_main.o/
+hns/hns_dsaf_ppe.o/
+hns/hns_dsaf_rcb.o/
+hns/hns_dsaf_xgmac.o/
+hns/hns_enet.o/
+hns/hns_ethtool.o/
+hns3/hnae3.o/
+hns3/hns3_enet.o/
+hns3/hns3_ethtool.o/
+hns3/hns3_debugfs.o/
+hns3/hns3pf/hclge_main.o/
+hns3/hns3pf/hclge_mdio.o/
+hns3/hns3pf/hclge_tm.o/
+hns3/hns3pf/hclge_regs.o/
+hns3/hns3pf/hclge_mbx.o/
+hns3/hns3pf/hclge_err.o/
+hns3/hns3pf/hclge_debugfs.o/
+hns3/hns3pf/hclge_ptp.o/
+hns3/hns3pf/hclge_devlink.o/
+hns3/hns3_common/hclge_comm_cmd.o/
+hns3/hns3_common/hclge_comm_rss.o/
+hns3/hns3_common/hclge_comm_tqp_stats.o/
+/0              0           0     0     644     160408    `
+/16             0           0     0     644     60376     `
+/28             0           0     0     644     95096     `
+/40             0           0     0     644     86472     `
+/60             0           0     0     644     160808    `
+/81             0           0     0     644     84720     `
+/101            0           0     0     644     73608     `
+/122            0           0     0     644     307328    `
+/143            0           0     0     644     92144     `
+/163            0           0     0     644     144120    `
+/183            0           0     0     644     149104    `
+/205            0           0     0     644     255232    `
+/221            0           0     0     644     92312     `
+/240            0           0     0     644     59912     `
+/254            0           0     0     644     454808    `
+/272            0           0     0     644     147400    `
+/293            0           0     0     644     100608    `
+/314            0           0     0     644     791096    `
+/340            0           0     0     644     48968     `
+/366            0           0     0     644     115840    `
+/390            0           0     0     644     66560     `
+/416            0           0     0     644     109448    `
+/441            0           0     0     644     171584    `
+/466            0           0     0     644     211552    `
+/495            0           0     0     644     102208    `
+/520            0           0     0     644     31920     `
+/549            0           0     0     644     86008     `
+/584            0           0     0     644     49400     `
+/619            0           0     0     644     30544     `

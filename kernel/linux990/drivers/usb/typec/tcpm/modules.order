@@ -1,0 +1,5 @@
+drivers/usb/typec/tcpm/tcpm.o
+drivers/usb/typec/tcpm/fusb302.o
+drivers/usb/typec/tcpm/tcpci.o
+drivers/usb/typec/tcpm/tcpci_maxim.o
+drivers/usb/typec/tcpm/qcom/qcom_pmic_tcpm.o

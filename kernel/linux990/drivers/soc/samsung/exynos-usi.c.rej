@@ -1,0 +1,31 @@
+--- drivers/soc/samsung/exynos-usi.c
++++ drivers/soc/samsung/exynos-usi.c
+@@ -195,13 +203,22 @@ static int exynos_usi_parse_dt(struct device_node *np, struct exynos_usi *usi)
+ 	usi->mode = mode;
+ 
+ 	usi->sysreg = syscon_regmap_lookup_by_phandle(np, "samsung,sysreg");
+-	if (IS_ERR(usi->sysreg))
+-		return PTR_ERR(usi->sysreg);
++	if (IS_ERR(usi->sysreg)) {
++		/* samsung,sysreg is optional: without it the wrapper only performs
++		 * the USI_CON reset and leaves the bootloader's SW_CONF mode. */
++		if (usi->sysreg == ERR_PTR(-ENODEV)) {
++			usi->sysreg = NULL;
++		} else {
++			return PTR_ERR(usi->sysreg);
++		}
++	}
+ 
+-	ret = of_property_read_u32_index(np, "samsung,sysreg", 1,
+-					 &usi->sw_conf);
+-	if (ret)
+-		return ret;
++	if (usi->sysreg) {
++		ret = of_property_read_u32_index(np, "samsung,sysreg", 1,
++						 &usi->sw_conf);
++		if (ret)
++			return ret;
++	}
+ 
+ 	usi->clkreq_on = of_property_read_bool(np, "samsung,clkreq-on");
+ 

@@ -1,0 +1,1 @@
+savedcmd_drivers/staging/vc04_services/vchiq.o := aarch64-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/staging/vc04_services/vchiq.o @drivers/staging/vc04_services/vchiq.mod 

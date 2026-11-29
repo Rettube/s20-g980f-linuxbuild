@@ -1,0 +1,1 @@
+savedcmd_arch/arm64/boot/dts/renesas/r9a08g045s33-smarc-pmod1-type-3a.dtb := ./scripts/dtc/fdtoverlay -o arch/arm64/boot/dts/renesas/r9a08g045s33-smarc-pmod1-type-3a.dtb -i arch/arm64/boot/dts/renesas/r9a08g045s33-smarc.dtb arch/arm64/boot/dts/renesas/r9a08g045s33-smarc-pmod1-type-3a.dtbo 

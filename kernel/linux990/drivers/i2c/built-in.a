@@ -1,0 +1,79 @@
+!<thin>
+//                                              808       `
+i2c-boardinfo.o/
+i2c-core-base.o/
+i2c-core-smbus.o/
+i2c-core-acpi.o/
+i2c-core-slave.o/
+i2c-core-of.o/
+i2c-core-of-prober.o/
+i2c-smbus.o/
+i2c-dev.o/
+i2c-mux.o/
+algos/i2c-algo-bit.o/
+busses/i2c-bcm-iproc.o/
+busses/i2c-designware-common.o/
+busses/i2c-designware-master.o/
+busses/i2c-designware-platdrv.o/
+busses/i2c-exynos5.o/
+busses/i2c-imx.o/
+busses/i2c-imx-lpi2c.o/
+busses/i2c-meson.o/
+busses/i2c-mt65xx.o/
+busses/i2c-mv64xxx.o/
+busses/i2c-omap.o/
+busses/i2c-owl.o/
+busses/i2c-pasemi-core.o/
+busses/i2c-pasemi-platform.o/
+busses/i2c-pxa.o/
+busses/i2c-qup.o/
+busses/i2c-riic.o/
+busses/i2c-rk3x.o/
+busses/i2c-s3c2410.o/
+busses/i2c-sh_mobile.o/
+busses/i2c-tegra.o/
+busses/i2c-tegra-bpmp.o/
+busses/i2c-uniphier-f.o/
+busses/i2c-rcar.o/
+busses/i2c-brcmstb.o/
+busses/i2c-cros-ec-tunnel.o/
+muxes/i2c-mux-pca954x.o/
+
+/0              0           0     0     644     34528     `
+/17             0           0     0     644     189848    `
+/34             0           0     0     644     57656     `
+/52             0           0     0     644     72904     `
+/69             0           0     0     644     20936     `
+/87             0           0     0     644     47568     `
+/102            0           0     0     644     49616     `
+/124            0           0     0     644     59312     `
+/137            0           0     0     644     95896     `
+/148            0           0     0     644     58000     `
+/159            0           0     0     644     53456     `
+/181            0           0     0     644     231120    `
+/205            0           0     0     644     81136     `
+/237            0           0     0     644     77000     `
+/269            0           0     0     644     64672     `
+/302            0           0     0     644     84560     `
+/324            0           0     0     644     188832    `
+/342            0           0     0     644     134896    `
+/366            0           0     0     644     58440     `
+/386            0           0     0     644     124208    `
+/407            0           0     0     644     85616     `
+/429            0           0     0     644     133480    `
+/448            0           0     0     644     77320     `
+/466            0           0     0     644     61128     `
+/492            0           0     0     644     23424     `
+/522            0           0     0     644     109576    `
+/540            0           0     0     644     129440    `
+/558            0           0     0     644     89768     `
+/577            0           0     0     644     85608     `
+/596            0           0     0     644     85888     `
+/618            0           0     0     644     116240    `
+/642            0           0     0     644     176016    `
+/662            0           0     0     644     45960     `
+/687            0           0     0     644     64104     `
+/712            0           0     0     644     129048    `
+/731            0           0     0     644     65680     `
+/753            0           0     0     644     48040     `
+/782            0           0     0     644     72472     `

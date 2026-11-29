@@ -1,0 +1,3 @@
+drivers/net/ethernet/ti/icssg-prueth.o
+drivers/net/ethernet/ti/icssg.o
+drivers/net/ethernet/ti/icssg/icss_iep.o

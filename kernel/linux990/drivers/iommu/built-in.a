@@ -1,0 +1,42 @@
+!<thin>
+//                                              380       `
+arm/arm-smmu/qcom_iommu.o/
+arm/arm-smmu/arm-smmu.o/
+arm/arm-smmu/arm-smmu-impl.o/
+arm/arm-smmu/arm-smmu-nvidia.o/
+arm/arm-smmu/arm-smmu-qcom.o/
+arm/arm-smmu-v3/arm-smmu-v3.o/
+iommu.o/
+iommu-traces.o/
+iommu-sysfs.o/
+dma-iommu.o/
+io-pgtable.o/
+io-pgtable-arm-v7s.o/
+io-pgtable-arm.o/
+io-pgtable-dart.o/
+iova.o/
+of_iommu.o/
+mtk_iommu.o/
+rockchip-iommu.o/
+tegra-smmu.o/
+apple-dart.o/
+/0              0           0     0     644     96216     `
+/27             0           0     0     644     254864    `
+/52             0           0     0     644     48952     `
+/82             0           0     0     644     51776     `
+/114            0           0     0     644     104240    `
+/144            0           0     0     644     380456    `
+/175            0           0     0     644     220584    `
+/184            0           0     0     644     7976      `
+/200            0           0     0     644     33000     `
+/215            0           0     0     644     183120    `
+/228            0           0     0     644     17896     `
+/242            0           0     0     644     68440     `
+/264            0           0     0     644     94632     `
+/282            0           0     0     644     60336     `
+/301            0           0     0     644     99864     `
+/309            0           0     0     644     27544     `
+/321            0           0     0     644     136568    `
+/334            0           0     0     644     135768    `
+/352            0           0     0     644     115952    `
+/366            0           0     0     644     109416    `

@@ -1,0 +1,1 @@
+savedcmd_fs/erofs/built-in.a := rm -f fs/erofs/built-in.a;  printf "fs/erofs/%s " super.o inode.o data.o namei.o dir.o sysfs.o xattr.o decompressor.o zmap.o zdata.o zutil.o fileio.o | xargs aarch64-linux-gnu-ar cDPrST fs/erofs/built-in.a

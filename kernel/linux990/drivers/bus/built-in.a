@@ -1,0 +1,51 @@
+!<thin>
+//                                              402       `
+arm-cci.o/
+hisi_lpc.o/
+brcmstb_gisb.o/
+fsl-mc/fsl-mc-bus.o/
+fsl-mc/mc-sys.o/
+fsl-mc/mc-io.o/
+fsl-mc/dpbp.o/
+fsl-mc/dpcon.o/
+fsl-mc/dprc.o/
+fsl-mc/dprc-driver.o/
+fsl-mc/fsl-mc-allocator.o/
+fsl-mc/fsl-mc-msi.o/
+fsl-mc/dpmcp.o/
+fsl-mc/obj-api.o/
+qcom-ebi2.o/
+stm32_firewall.o/
+stm32_rifsc.o/
+stm32_etzpc.o/
+sun50i-de2.o/
+sunxi-rsb.o/
+simple-pm-bus.o/
+ti-sysc.o/
+uniphier-system-bus.o/
+vexpress-config.o/
+
+/0              0           0     0     644     33104     `
+/11             0           0     0     644     49008     `
+/23             0           0     0     644     47360     `
+/39             0           0     0     644     95080     `
+/60             0           0     0     644     23952     `
+/77             0           0     0     644     23048     `
+/93             0           0     0     644     19264     `
+/108            0           0     0     644     20688     `
+/124            0           0     0     644     36568     `
+/139            0           0     0     644     48464     `
+/161            0           0     0     644     47304     `
+/188            0           0     0     644     20976     `
+/209            0           0     0     644     13544     `
+/225            0           0     0     644     17968     `
+/243            0           0     0     644     30032     `
+/256            0           0     0     644     32152     `
+/274            0           0     0     644     34080     `
+/289            0           0     0     644     25688     `
+/304            0           0     0     644     13656     `
+/318            0           0     0     644     90008     `
+/331            0           0     0     644     24080     `
+/348            0           0     0     644     203648    `
+/359            0           0     0     644     28712     `
+/382            0           0     0     644     57416     `

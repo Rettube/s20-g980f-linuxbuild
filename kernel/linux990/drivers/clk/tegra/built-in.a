@@ -1,0 +1,51 @@
+!<thin>
+//                                              392       `
+clk.o/
+clk-audio-sync.o/
+clk-device.o/
+clk-dfll.o/
+clk-divider.o/
+clk-periph.o/
+clk-periph-fixed.o/
+clk-periph-gate.o/
+clk-pll.o/
+clk-pll-out.o/
+clk-sdmmc-mux.o/
+clk-super.o/
+clk-tegra-audio.o/
+clk-tegra-periph.o/
+clk-tegra-fixed.o/
+clk-tegra-super-cclk.o/
+clk-tegra-super-gen4.o/
+clk-tegra124-dfll-fcpu.o/
+clk-tegra124.o/
+cvb.o/
+clk-tegra210.o/
+clk-tegra210-emc.o/
+clk-bpmp.o/
+clk-utils.o/
+
+/0              0           0     0     644     48944     `
+/7              0           0     0     644     17080     `
+/25             0           0     0     644     30608     `
+/39             0           0     0     644     107160    `
+/51             0           0     0     644     26008     `
+/66             0           0     0     644     42040     `
+/80             0           0     0     644     21864     `
+/100            0           0     0     644     29024     `
+/119            0           0     0     644     196024    `
+/130            0           0     0     644     29216     `
+/145            0           0     0     644     40664     `
+/162            0           0     0     644     40432     `
+/175            0           0     0     644     39128     `
+/194            0           0     0     644     147656    `
+/214            0           0     0     644     34272     `
+/233            0           0     0     644     30648     `
+/257            0           0     0     644     36032     `
+/281            0           0     0     644     46648     `
+/307            0           0     0     644     90040     `
+/323            0           0     0     644     17632     `
+/330            0           0     0     644     265920    `
+/346            0           0     0     644     36024     `
+/366            0           0     0     644     41896     `
+/378            0           0     0     644     9640      `

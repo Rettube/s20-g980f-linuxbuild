@@ -1,0 +1,47 @@
+!<thin>
+//                                              336       `
+libata-core.o/
+libata-scsi.o/
+libata-eh.o/
+libata-transport.o/
+libata-trace.o/
+libata-sata.o/
+libata-sff.o/
+libata-pmp.o/
+libata-acpi.o/
+libata-pata-timings.o/
+ahci.o/
+libahci.o/
+ahci_platform.o/
+libahci_platform.o/
+sata_sil24.o/
+ahci_ceva.o/
+ahci_mvebu.o/
+ahci_xgene.o/
+ahci_qoriq.o/
+sata_rcar.o/
+pata_platform.o/
+pata_of_platform.o/
+
+/0              0           0     0     644     348872    `
+/15             0           0     0     644     254952    `
+/30             0           0     0     644     216048    `
+/43             0           0     0     644     98440     `
+/63             0           0     0     644     46704     `
+/79             0           0     0     644     125296    `
+/94             0           0     0     644     226232    `
+/108            0           0     0     644     105064    `
+/122            0           0     0     644     94368     `
+/137            0           0     0     644     69144     `
+/160            0           0     0     644     181688    `
+/168            0           0     0     644     265888    `
+/179            0           0     0     644     73184     `
+/196            0           0     0     644     113760    `
+/216            0           0     0     644     140352    `
+/230            0           0     0     644     97264     `
+/243            0           0     0     644     85440     `
+/257            0           0     0     644     129952    `
+/271            0           0     0     644     99568     `
+/285            0           0     0     644     157848    `
+/298            0           0     0     644     66712     `
+/315            0           0     0     644     68752     `

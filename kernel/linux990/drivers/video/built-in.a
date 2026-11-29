@@ -1,0 +1,83 @@
+!<thin>
+//                                              836       `
+aperture.o/
+screen_info_generic.o/
+screen_info_pci.o/
+cmdline.o/
+nomodeset.o/
+hdmi.o/
+console/dummycon.o/
+logo/logo.o/
+logo/logo_linux_clut224.o/
+fbdev/core/fb_notify.o/
+fbdev/core/fb_info.o/
+fbdev/core/fbmem.o/
+fbdev/core/fbcmap.o/
+fbdev/core/modedb.o/
+fbdev/core/fbcvt.o/
+fbdev/core/fb_cmdline.o/
+fbdev/core/fb_backlight.o/
+fbdev/core/fbmon.o/
+fbdev/core/fb_defio.o/
+fbdev/core/fb_chrdev.o/
+fbdev/core/fb_procfs.o/
+fbdev/core/fbsysfs.o/
+fbdev/core/fbcon.o/
+fbdev/core/bitblit.o/
+fbdev/core/softcursor.o/
+fbdev/core/fb_logo.o/
+fbdev/core/cfbfillrect.o/
+fbdev/core/cfbcopyarea.o/
+fbdev/core/cfbimgblt.o/
+fbdev/core/fb_io_fops.o/
+fbdev/core/sysfillrect.o/
+fbdev/core/syscopyarea.o/
+fbdev/core/sysimgblt.o/
+fbdev/core/fb_sys_fops.o/
+fbdev/xen-fbfront.o/
+fbdev/efifb.o/
+display_timing.o/
+videomode.o/
+of_display_timing.o/
+of_videomode.o/
+
+/0              0           0     0     644     37096     `
+/12             0           0     0     644     13176     `
+/35             0           0     0     644     18936     `
+/54             0           0     0     644     32192     `
+/65             0           0     0     644     14768     `
+/78             0           0     0     644     83904     `
+/86             0           0     0     644     25008     `
+/106            0           0     0     644     16088     `
+/119            0           0     0     644     11712     `
+/146            0           0     0     644     28976     `
+/170            0           0     0     644     33944     `
+/192            0           0     0     644     76432     `
+/212            0           0     0     644     62784     `
+/233            0           0     0     644     67432     `
+/254            0           0     0     644     40000     `
+/274            0           0     0     644     29304     `
+/299            0           0     0     644     7984      `
+/326            0           0     0     644     52704     `
+/346            0           0     0     644     66576     `
+/369            0           0     0     644     87144     `
+/393            0           0     0     644     30120     `
+/417            0           0     0     644     56120     `
+/439            0           0     0     644     183488    `
+/459            0           0     0     644     28728     `
+/481            0           0     0     644     15232     `
+/506            0           0     0     644     46152     `
+/528            0           0     0     644     53480     `
+/554            0           0     0     644     75024     `
+/580            0           0     0     644     44712     `
+/604            0           0     0     644     47608     `
+/629            0           0     0     644     41872     `
+/655            0           0     0     644     55760     `
+/681            0           0     0     644     39544     `
+/705            0           0     0     644     41040     `
+/731            0           0     0     644     58968     `
+/752            0           0     0     644     54528     `
+/767            0           0     0     644     11992     `
+/785            0           0     0     644     8696      `
+/798            0           0     0     644     28384     `
+/819            0           0     0     644     10616     `

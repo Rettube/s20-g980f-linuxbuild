@@ -1,0 +1,102 @@
+!<thin>
+//                                              646       `
+core.o/
+syscall.o/
+verifier.o/
+inode.o/
+helpers.o/
+tnum.o/
+log.o/
+token.o/
+bpf_iter.o/
+map_iter.o/
+task_iter.o/
+prog_iter.o/
+link_iter.o/
+hashtab.o/
+arraymap.o/
+percpu_freelist.o/
+bpf_lru_list.o/
+lpm_trie.o/
+map_in_map.o/
+bloom_filter.o/
+local_storage.o/
+queue_stack_maps.o/
+ringbuf.o/
+bpf_local_storage.o/
+bpf_task_storage.o/
+disasm.o/
+mprog.o/
+trampoline.o/
+btf.o/
+memalloc.o/
+arena.o/
+range_tree.o/
+dispatcher.o/
+devmap.o/
+cpumap.o/
+offload.o/
+net_namespace.o/
+tcx.o/
+stackmap.o/
+cgroup_iter.o/
+bpf_cgrp_storage.o/
+cgroup.o/
+reuseport_array.o/
+bpf_struct_ops.o/
+cpumask.o/
+crypto.o/
+relo_core.o/
+btf_iter.o/
+btf_relocate.o/
+kmem_cache_iter.o/
+/0              0           0     0     644     304864    `
+/8              0           0     0     644     577208    `
+/19             0           0     0     644     964912    `
+/31             0           0     0     644     94432     `
+/40             0           0     0     644     348304    `
+/51             0           0     0     644     15240     `
+/59             0           0     0     644     79016     `
+/66             0           0     0     644     54720     `
+/75             0           0     0     644     104696    `
+/87             0           0     0     644     33640     `
+/99             0           0     0     644     98416     `
+/112            0           0     0     644     19160     `
+/125            0           0     0     644     19208     `
+/138            0           0     0     644     279824    `
+/149            0           0     0     644     129976    `
+/161            0           0     0     644     36312     `
+/180            0           0     0     644     57456     `
+/196            0           0     0     644     56800     `
+/208            0           0     0     644     22472     `
+/222            0           0     0     644     44328     `
+/238            0           0     0     644     69648     `
+/255            0           0     0     644     45224     `
+/275            0           0     0     644     72864     `
+/286            0           0     0     644     86504     `
+/307            0           0     0     644     57344     `
+/327            0           0     0     644     63768     `
+/337            0           0     0     644     56648     `
+/346            0           0     0     644     118112    `
+/360            0           0     0     644     524648    `
+/367            0           0     0     644     161224    `
+/379            0           0     0     644     74000     `
+/388            0           0     0     644     62312     `
+/402            0           0     0     644     24416     `
+/416            0           0     0     644     135616    `
+/426            0           0     0     644     107800    `
+/436            0           0     0     644     149864    `
+/447            0           0     0     644     75408     `
+/464            0           0     0     644     79568     `
+/471            0           0     0     644     73816     `
+/483            0           0     0     644     52072     `
+/498            0           0     0     644     56200     `
+/518            0           0     0     644     287680    `
+/528            0           0     0     644     34752     `
+/547            0           0     0     644     101256    `
+/565            0           0     0     644     68504     `
+/576            0           0     0     644     46192     `
+/586            0           0     0     644     78376     `
+/599            0           0     0     644     12704     `
+/611            0           0     0     644     31528     `
+/627            0           0     0     644     36920     `

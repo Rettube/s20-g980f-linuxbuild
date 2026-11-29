@@ -1,0 +1,20 @@
+!<thin>
+//                                              128       `
+edac_mc.o/
+edac_device.o/
+edac_mc_sysfs.o/
+edac_module.o/
+edac_device_sysfs.o/
+wq.o/
+edac_pci.o/
+edac_pci_sysfs.o/
+ghes_edac.o/
+/0              0           0     0     644     80120     `
+/11             0           0     0     644     48128     `
+/26             0           0     0     644     78016     `
+/43             0           0     0     644     18928     `
+/58             0           0     0     644     41032     `
+/79             0           0     0     644     15720     `
+/85             0           0     0     644     42752     `
+/97             0           0     0     644     67152     `
+/115            0           0     0     644     54352     `

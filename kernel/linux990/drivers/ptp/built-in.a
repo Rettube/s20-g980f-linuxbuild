@@ -1,0 +1,22 @@
+!<thin>
+//                                              148       `
+ptp_clock.o/
+ptp_chardev.o/
+ptp_sysfs.o/
+ptp_vclock.o/
+ptp_dte.o/
+ptp_kvm_arm.o/
+ptp_kvm_common.o/
+ptp_vmclock.o/
+ptp_qoriq.o/
+ptp_qoriq_debugfs.o/
+/0              0           0     0     644     68912     `
+/13             0           0     0     644     62344     `
+/28             0           0     0     644     59632     `
+/41             0           0     0     644     52736     `
+/55             0           0     0     644     41248     `
+/66             0           0     0     644     9016      `
+/81             0           0     0     644     37656     `
+/99             0           0     0     644     64440     `
+/114            0           0     0     644     77144     `
+/127            0           0     0     644     30888     `

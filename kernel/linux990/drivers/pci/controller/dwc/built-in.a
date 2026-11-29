@@ -1,0 +1,32 @@
+!<thin>
+//                                              256       `
+pcie-designware.o/
+pcie-designware-host.o/
+pcie-designware-ep.o/
+pci-imx6.o/
+pci-layerscape.o/
+pcie-qcom-common.o/
+pcie-qcom.o/
+pcie-armada8k.o/
+pcie-dw-rockchip.o/
+pcie-kirin.o/
+pcie-histb.o/
+pcie-visconti.o/
+pcie-hisi.o/
+pcie-al.o/
+pcie-tegra194-acpi.o/
+/0              0           0     0     644     97856     `
+/19             0           0     0     644     80216     `
+/43             0           0     0     644     99768     `
+/65             0           0     0     644     132576    `
+/77             0           0     0     644     50056     `
+/95             0           0     0     644     23896     `
+/115            0           0     0     644     170184    `
+/128            0           0     0     644     42920     `
+/145            0           0     0     644     58392     `
+/165            0           0     0     644     60680     `
+/179            0           0     0     644     63552     `
+/193            0           0     0     644     43696     `
+/210            0           0     0     644     24024     `
+/223            0           0     0     644     17152     `
+/234            0           0     0     644     24912     `
