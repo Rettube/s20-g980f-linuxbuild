@@ -1,0 +1,38 @@
+name: Build mainline kernel for x1slte
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-aarch64-linux-gnu make bc bison flex \
+            libssl-dev device-tree-compiler git
+
+      - name: Build kernel
+        run: |
+          ./kernel/build.sh
+
+      - name: Verify DTB
+        run: |
+          dtc -I dtb -O dts -o /tmp/x1slte.check.dts \
+            kernel/linux990/arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb
+          grep -q "Samsung Galaxy S20" /tmp/x1slte.check.dts
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: x1slte-kernel
+          path: |
+            kernel/linux990/arch/arm64/boot/Image
+            kernel/linux990/arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb

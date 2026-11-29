@@ -1,0 +1,39 @@
+# Build artifacts
+*.img
+*.dtb
+*.dts
+*.gz
+*.zst
+*.tar
+*.zip
+*.patch
+
+# Kernel build output
+linux990/
+*.o
+*.ko
+Module.symvers
+modules.order
+.config
+.config.old
+
+# pmaports build
+pkg/
+src/
+*.apk
+*.apk.tar.gz
+
+# IDE / OS
+.idea/
+.vscode/
+__pycache__/
+*.swp
+.DS_Store
+
+# Backups
+*.bak
+*.orig
+
+# Survey dumps
+survey-*/
+*.dmp

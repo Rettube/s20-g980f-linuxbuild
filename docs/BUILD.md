@@ -3,72 +3,52 @@
 ## Предварительные требования
 
 - Linux-хост (x86_64 или arm64)
-- Кросс-компилятор `aarch64-linux-gnu-gcc` (или нативный GCC на arm64)
-- `git`, `make`, `bc`, `bison`, `flex`, `openssl-dev`, `dtc` (device-tree compiler)
-- Не использовать `-j$(nproc)` — используйте `nice -n 19 make -jN` (N ≈ ядер/2)
+- Кросс-компилятор `aarch64-linux-gnu-gcc`
+- `git`, `make`, `bc`, `bison`, `flex`, `openssl-dev`, `dtc`
 
-## 1. Клонировать базовое ядро
-
-```bash
-cd ~/s20-g980f-port/kernel
-git clone https://github.com/exynos990-mainline/linux.git linux990
-cd linux990
-# Ветка с уже влитой поддержкой exynos990/x1slte (mainline >= 6.14)
-git checkout <убедиться, что есть exynos990-x1slte.dts>
-```
-
-## 2. Наложить патчи
+## 1. Собрать ядро
 
 ```bash
-cd ~/s20-g980f-port/kernel/linux990
-patch -p1 < ../patches/linux990-working-tree.patch
-# panfrost G77, если не вошёл в working-tree patch
-patch -p1 < ../patches/panfrost-g77-r0p1.patch
+cd /home/germanio/s20-g980f-port
+chmod +x kernel/build.sh
+./kernel/build.sh
 ```
 
-Патчи пока нужно собрать из референсов:
-- `Bentlybro/z3s-mainline-linux/kernel/patches/linux990-working-tree.patch` (UFS, microSD, ACPM, Panfrost)
-- `bshbsh404/galaxy-s20fe-mainline-linux/kernel/patches/` (r8s-специфичные)
+Скрипт:
+1. Клонирует `exynos990-mainline/linux` (основа — mainline ≥ 6.14 с апстримным x1slte DTS)
+2. Накладывает патчи из `kernel/patches/` (если есть)
+3. Копирует `dts/exynos990-x1slte.dts`
+4. Применяет фрагмент конфига из `config/linux990-x1slte.config`
+5. Собирает `Image`, `dtbs`, `modules`
 
-## 3. Скопировать Device Tree и конфиг
+## 2. Проверить DTB
 
 ```bash
-cp ~/s20-g980f-port/dts/exynos990-x1slte.dts arch/arm64/boot/dts/exynos/
-# exynos990-x1s-common.dtsi уже есть в upstream >= 6.14
-cat ~/s20-g980f-port/config/linux990-x1slte.config >> .config
-make ARCH=arm64 olddefconfig
+dtc -I dtb -O dts -o x1slte.check.dts \
+  kernel/linux990/arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb
+grep -E "model|compatible" x1slte.check.dts | head
 ```
 
-## 4. Собрать
+## 3. Упаковать boot-образ (для lk3rd)
 
 ```bash
-make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- \
-     KBUILD_BUILD_VERSION="1-postmarketOS" \
-     Image dtbs modules -j6
+chmod +x tools/build-image.sh
+./tools/build-image.sh \
+  kernel/linux990/arch/arm64/boot/Image.gz \
+  kernel/linux990/arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb \
+  initramfs.img \
+  boot-x1slte.img
 ```
 
-Результат:
-- `arch/arm64/boot/Image`
-- `arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb`
-- `arch/arm64/boot/Image.gz` (для mkbootimg/lk3rd)
-
-## 5. Проверить DTB
+## 4. Прошить (когда устройство будет)
 
 ```bash
-dtc -I dtb -O dts -o x1slte.check.dts arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb
-grep -E "model|compatible|memory" x1slte.check.dts | head
+chmod +x tools/flash-z3s-style.sh
+./tools/flash-z3s-style.sh boot-x1slte.img
 ```
 
-## 6. Упаковка boot-образа
+> ⚠️ Только разделы `boot`, `dtbo`, `lk3rd`, `userdata`. Никогда не трогайте S-Boot, PIT, modem, efs.
 
-Для lk3rd (стандартный AOSP mkbootimg v2):
+## CI
 
-```bash
-mkbootimg --kernel arch/arm64/boot/Image.gz \
-          --dtb arch/arm64/boot/dts/exynos/exynos990-x1slte.dtb \
-          --ramdisk initramfs.img \
-          --header 2 \
-          --output boot-lk3rd.img
-```
-
-Для Samsung S-LK (edstorage формат с DTBO-таблицей) — см. `z3s-mainline-linux/bootloader/pack-uniloader-z3s.py`, адаптировать под x1slte.
+Сборка запускается автоматически при пуше через `.github/workflows/build.yml`.
