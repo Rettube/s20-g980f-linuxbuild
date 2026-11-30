@@ -42,8 +42,8 @@ sudo apt-get install -y \
 ## 2. Repository Cloning and Preparation
 
 ```bash
-git clone https://github.com/Rettube/s20-g980f-mainline.git
-cd s20-g980f-mainline
+git clone https://github.com/Rettube/s20-g980f-linuxbuild.git
+cd s20-g980f-linuxbuild
 ```
 
 The repository contains:
@@ -251,5 +251,5 @@ pmbootstrap flasher flash_rootfs
 - [ ] Full user data backup made
 - [ ] Heimdall installed and recognized in Download mode
 - [ ] Device firmware number checked (5th-from-last digit ≤ 9 for custom loaders)
-- [ ] Repository `s20-g980f-mainline` cloned
+- [ ] Repository `s20-g980f-linuxbuild` cloned
 - [ ] `boot`, `dtbo`, `vbmeta` dumps from device (just in case)

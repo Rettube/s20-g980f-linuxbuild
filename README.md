@@ -1,6 +1,6 @@
 # Nura + mainline Linux для Samsung Galaxy S20 4G (SM-G980F, x1slte)
 
-[![CI](https://github.com/Rettube/s20-g980f-mainline/actions/workflows/ci.yml/badge.svg)](https://github.com/Rettube/s20-g980f-mainline/actions/workflows/ci.yml)
+[![CI](https://github.com/Rettube/s20-g980f-linuxbuild/actions/workflows/ci.yml/badge.svg)](https://github.com/Rettube/s20-g980f-linuxbuild/actions/workflows/ci.yml)
 [![License: GPL-2.0](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](LICENSE)
 [![SoC: Exynos 990](https://img.shields.io/badge/SoC-Exynos%20990-green.svg)](https://en.wikipedia.org/wiki/Exynos_990)
 [![Kernel: mainline 6.14](https://img.shields.io/badge/Kernel-mainline%206.14-orange.svg)](kernel/linux990)

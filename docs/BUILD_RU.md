@@ -42,8 +42,8 @@ sudo apt-get install -y \
 ## 2. Клонирование и подготовка репозитория
 
 ```bash
-git clone https://github.com/Rettube/s20-g980f-mainline.git
-cd s20-g980f-mainline
+git clone https://github.com/Rettube/s20-g980f-linuxbuild.git
+cd s20-g980f-linuxbuild
 ```
 
 Репозиторий содержит:
@@ -251,5 +251,5 @@ pmbootstrap flasher flash_rootfs
 - [ ] Сделан полный бэкап пользовательских данных
 - [ ] Heimdall установлен и распознан устройство в Download mode
 - [ ] Номер сборки устройства проверен (5-й символ с конца ≤ 9 для прошивки кастомных загрузчиков)
-- [ ] Репозиторий `s20-g980f-mainline` клонирован
+- [ ] Репозиторий `s20-g980f-linuxbuild` клонирован
 - [ ] Дампы `boot`, `dtbo`, `vbmeta` сняты с устройства (на всякий случай)
