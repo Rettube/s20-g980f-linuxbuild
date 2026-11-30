@@ -9,6 +9,10 @@
 **Samsung Galaxy S20 4G (SM-G980F, codename `x1slte`, Exynos 990 / exynos9830)**.
 
 > 🇬🇧 English version: [README.EN.md](README.EN.md)
+>
+> ⚠️ **Это репозиторий первой ветки (база 6.14-rc2).** Актуальная сборка на
+> stable **v7.3.6** — в отдельном репозитории:
+> [s20-g980f-mainline-stable](https://github.com/Rettube/s20-g980f-mainline-stable).
 
 ---
 

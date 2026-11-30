@@ -4,6 +4,10 @@ Home page of the mainline Linux and Nura port for Samsung Galaxy S20 4G (SM-G980
 
 Status: early bring-up. Only boot DT so far.
 
+> ⚠️ **This is the first-branch repository (6.14-rc2 base).** The current build
+> on stable **v7.3.6** lives in a separate repository:
+> [s20-g980f-mainline-stable](https://github.com/Rettube/s20-g980f-mainline-stable).
+
 ## Related Exynos 990 Ports
 
 | Device | Codename | mainline Status | Source |
