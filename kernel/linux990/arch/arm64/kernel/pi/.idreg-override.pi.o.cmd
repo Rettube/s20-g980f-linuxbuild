@@ -1,1 +1,0 @@
-savedcmd_arch/arm64/kernel/pi/idreg-override.pi.o := aarch64-linux-gnu-objcopy --prefix-symbols=__pi_ --remove-section=.note.gnu.property  arch/arm64/kernel/pi/idreg-override.o arch/arm64/kernel/pi/idreg-override.pi.o && arch/arm64/kernel/pi/relacheck arch/arm64/kernel/pi/idreg-override.pi.o arch/arm64/kernel/pi/idreg-override.o

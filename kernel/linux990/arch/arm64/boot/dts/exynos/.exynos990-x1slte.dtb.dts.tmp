@@ -1,6 +1,0 @@
-# 0 "arch/arm64/boot/dts/exynos/exynos990-x1slte.dts"
-# 0 "<built-in>"
-# 0 "<command-line>"
-# 1 "arch/arm64/boot/dts/exynos/exynos990-x1slte.dts"
-Π
-ών ― 8 H (   g    ! Samsung Galaxy S20 4G (SM-G980F)  ! samsung,x1slte samsung,exynos990        chosen  R ,console=tty0 root=/dev/sda32 rootwait ro s3cfb.bootloaderfb=0xf1000000 loglevel=4  memory@80000000   5memory  @ A € :° Α ΰ α p € ~ΐ  simple-framebuffer   simple-framebuffer   Eokay   L     R €   Y €  `a8r8g8b8   model compatible #address-cells #size-cells bootargs device_type reg status width height stride format

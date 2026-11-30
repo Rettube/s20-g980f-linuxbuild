@@ -1,1 +1,0 @@
-savedcmd_arch/arm64/boot/dts/freescale/imx8mp-kontron-dl.dtb := ./scripts/dtc/fdtoverlay -o arch/arm64/boot/dts/freescale/imx8mp-kontron-dl.dtb -i arch/arm64/boot/dts/freescale/imx8mp-kontron-bl-osm-s.dtb arch/arm64/boot/dts/freescale/imx8mp-kontron-dl.dtbo 

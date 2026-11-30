@@ -1,1 +1,0 @@
-savedcmd_drivers/mailbox/modules.order := {   echo drivers/mailbox/omap-mailbox.o;   echo drivers/mailbox/bcm-flexrm-mailbox.o;   echo drivers/mailbox/mtk-adsp-mailbox.o;   echo drivers/mailbox/mtk-cmdq-mailbox.o; :; } > drivers/mailbox/modules.order

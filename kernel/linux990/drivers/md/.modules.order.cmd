@@ -1,1 +1,0 @@
-savedcmd_drivers/md/modules.order := {   echo drivers/md/md-mod.o;   echo drivers/md/dm-mod.o;   echo drivers/md/dm-bufio.o;   echo drivers/md/dm-mirror.o;   echo drivers/md/dm-log.o;   echo drivers/md/dm-region-hash.o;   echo drivers/md/dm-zero.o;   echo drivers/md/dm-verity.o; :; } > drivers/md/modules.order

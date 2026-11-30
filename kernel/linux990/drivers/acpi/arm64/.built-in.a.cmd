@@ -1,1 +1,0 @@
-savedcmd_drivers/acpi/arm64/built-in.a := rm -f drivers/acpi/arm64/built-in.a;  printf "drivers/acpi/arm64/%s " apmt.o gtdt.o iort.o cpuidle.o amba.o dma.o init.o thermal_cpufreq.o | xargs aarch64-linux-gnu-ar cDPrST drivers/acpi/arm64/built-in.a

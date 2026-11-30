@@ -1,1 +1,0 @@
-savedcmd_drivers/net/ethernet/ti/modules.order := {   echo drivers/net/ethernet/ti/icssg-prueth.o;   echo drivers/net/ethernet/ti/icssg.o;   echo drivers/net/ethernet/ti/icssg/icss_iep.o; :; } > drivers/net/ethernet/ti/modules.order

@@ -1,8 +1,0 @@
-drivers/gpu/drm/hisilicon/hibmc/hibmc_drm_drv.o
-drivers/gpu/drm/hisilicon/hibmc/hibmc_drm_de.o
-drivers/gpu/drm/hisilicon/hibmc/hibmc_drm_vdac.o
-drivers/gpu/drm/hisilicon/hibmc/hibmc_drm_i2c.o
-drivers/gpu/drm/hisilicon/hibmc/dp/dp_aux.o
-drivers/gpu/drm/hisilicon/hibmc/dp/dp_link.o
-drivers/gpu/drm/hisilicon/hibmc/dp/dp_hw.o
-drivers/gpu/drm/hisilicon/hibmc/hibmc_drm_dp.o

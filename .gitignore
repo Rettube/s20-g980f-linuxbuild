@@ -1,21 +1,28 @@
-# Build artifacts
-*.img
-*.dtb
-*.dts
-*.gz
-*.zst
-*.tar
-*.zip
-*.patch
+# Kernel source is cloned at build time by kernel/build.sh (NOT tracked)
+kernel/linux990/
 
 # Kernel build output
-linux990/
 *.o
 *.ko
+*.mod
+*.mod.c
 Module.symvers
 modules.order
 .config
 .config.old
+/out/
+
+# Build artifacts / images
+*.img
+*.gz
+*.zst
+*.tar
+*.zip
+
+# NOTE: Device tree *sources* under dts/ ARE tracked (exynos990-x1slte.dts).
+# Only generated .dtb files are ignored.
+*.dtb
+*.dtb.tmp
 
 # pmaports build
 pkg/
@@ -30,9 +37,10 @@ __pycache__/
 *.swp
 .DS_Store
 
-# Backups
+# Backups / rejects
 *.bak
 *.orig
+*.rej
 
 # Survey dumps
 survey-*/

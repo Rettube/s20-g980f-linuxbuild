@@ -1,2 +1,0 @@
-k3-am6xx-phycore-disable-eth-phy.o: \
- arch/arm64/boot/dts/ti/k3-am6xx-phycore-disable-eth-phy.dtso

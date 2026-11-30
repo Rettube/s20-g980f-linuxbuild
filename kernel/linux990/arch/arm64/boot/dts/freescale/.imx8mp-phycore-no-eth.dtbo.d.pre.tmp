@@ -1,2 +1,0 @@
-imx8mp-phycore-no-eth.o: \
- arch/arm64/boot/dts/freescale/imx8mp-phycore-no-eth.dtso

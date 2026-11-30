@@ -1,1 +1,0 @@
-savedcmd_drivers/crypto/hisilicon/trng/hisi-trng-v2.o := aarch64-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/crypto/hisilicon/trng/hisi-trng-v2.o @drivers/crypto/hisilicon/trng/hisi-trng-v2.mod 

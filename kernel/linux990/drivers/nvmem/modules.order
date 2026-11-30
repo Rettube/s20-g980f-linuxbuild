@@ -1,7 +1,0 @@
-drivers/nvmem/layouts/sl28vpd.o
-drivers/nvmem/nvmem-imx-ocotp-ele.o
-drivers/nvmem/nvmem-layerscape-sfp.o
-drivers/nvmem/nvmem_meson_efuse.o
-drivers/nvmem/nvmem_sec_qfprom.o
-drivers/nvmem/nvmem-rmem.o
-drivers/nvmem/nvmem_qcom-spmi-sdam.o

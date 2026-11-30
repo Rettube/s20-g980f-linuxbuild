@@ -1,1 +1,0 @@
-savedcmd_drivers/staging/vc04_services/vchiq.mod := printf '%s\n'   interface/vchiq_arm/vchiq_core.o interface/vchiq_arm/vchiq_arm.o interface/vchiq_arm/vchiq_bus.o interface/vchiq_arm/vchiq_debugfs.o interface/vchiq_arm/vchiq_dev.o | awk '!x[$$0]++ { print("drivers/staging/vc04_services/"$$0) }' > drivers/staging/vc04_services/vchiq.mod
